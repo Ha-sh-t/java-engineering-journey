@@ -1,1 +1,45 @@
 
+**Topic**:Variables, Data Types & Type Conversion\
+**Difficulty**:Beginner\
+**Objective**:How Java handles primitive types and type conversion in actual execution\
+
+---
+**Problem:Employee Salary Calculator**\
+Write a Program that:\
+1. Declares and employee's basic salary as an int.<br>
+2. Declares HRA as double.<br>
+3. Declares bonus as an int. <br>
+4. Calculates the total salary.<br>
+5. Calculates the average monthly salary over 12 months.<br>
+6. Prints both results.<br>
+
+**Additional requirements**:
+
+* Store the total salary in a double.
+* Store the average in a double.
+* Do not use var.
+* Do not use hardcoded results in print statements.a
+
+**Conceptual questions**
+Answer these alongside your code:
+
+1. What happens if you store a double value in an int variable?
+2. What’s the difference between implicit and explicit type conversion?
+3. Consider:
+
+    int a = 10;
+    int b = 3;
+    double result = a / b;
+    System.out.println(result);
+    
+What gets printed, and why?
+
+4. How would you modify the expression to obtain the decimal result?
+
+**Answers:**\
+1. if I store double value in an int variable java compiler through an error , because int container(4 byte) is smaller than double(8 byte)
+2. **implicit** type conversion , also known as automatic type casting perform by compiler itself. for instance trying to storing int value in double.
+	**explicit** type conversion is about telling compiler specifically that convert this data type in described data type for instance trying to storing double
+	value in int , when you specified its type like (double) value , it will turncate fraction values and store integer part of double value in int varialbe.
+3. it will print 3.0
+4. In order to obtain decimal result , we either type cast(explicit) one of the value of division to double or make a or b as double value by adding 0.0 - something like 	that
