@@ -26,13 +26,13 @@ class EmployeeObject
 	EmployeeObject(int basicPay, double hra, int bonus)
 	{
 		this.basicPay = basicPay;
-		this.HRA = HRA;
+		this.hra = hra;
 		this.bonus = bonus;
 	}
 	
 	public double calculateTotalSalary()
 	{
-		return HRA+basicPay+bonus;
+		return hra+basicPay+bonus;
 	}
 	
 	public double averageMonthlySalary()
