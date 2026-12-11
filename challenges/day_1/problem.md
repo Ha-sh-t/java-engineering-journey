@@ -38,7 +38,7 @@ What gets printed, and why?
 
 **Answers:**\
 1. if I store double value in an int variable java compiler through an error , because int container(4 byte) is smaller than double(8 byte) (WRONG REASONING).It means there is loss of fraction or magnitude. that is why java does not do automatic narrowing conversion. It ask you to do, so that it confirms that you are the one who wants the narrowing.for instance - (int) 12e20 -> this will clamp to maximum value of int , (byte) 130 -> -126. that is why its need your confirmation that "I know it will change the value, do it anyway".\
-   why wrong reasoning: long a = b, where b is float type a and b both have 8 byte size still for this compiler through an error. what's matter is types range and whether it holds fraction.float cover larger range than long but long could not hold fraction.
+   why wrong reasoning: long a = b, where b is float type, even size of long is greater than float. still for this compiler through an error. what's matter is types range and whether it holds fraction.float cover larger range than long but long could not hold fraction. on the other hand storing long in float is ok.
 3. **implicit** type conversion , also known as automatic type casting perform by compiler itself. for instance trying to storing int value in double.
 	**explicit** type conversion is about telling compiler specifically that convert this data type in described data type for instance trying to storing double
 	value in int , when you specified its type like (double) value , it will turncate fraction values and store integer part of double value in int varialbe.
