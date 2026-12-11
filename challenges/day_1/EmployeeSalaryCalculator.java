@@ -1,8 +1,5 @@
 package day_1;
 
-import java.lang.*;
-import java.util.*;
-
 public class EmployeeSalaryCalculator
 {
 	public static void main(String[] args)
