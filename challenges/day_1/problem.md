@@ -43,4 +43,4 @@ What gets printed, and why?
 	**explicit** type conversion is about telling compiler specifically that convert this data type in described data type for instance trying to storing double
 	value in int , when you specified its type like (double) value , it will turncate fraction values and store integer part of double value in int varialbe.
 4. it will print 3.0
-5. In order to obtain decimal result , we either type cast(explicit) one of the value of division to double or make a or b as double value by adding 0.0 - something like 	that, means one of the value must be double type if you want the result as double type.
+5. To keep the fraction value when dividing two int value, One of the value must be floating point type at the moment of division. For this you can either use explicit conversion as (double)a/b or add 0.0 like (a+0.0)/b . but doing it later after division is too late because integer division already truncated the fraction.
