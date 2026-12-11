@@ -19,11 +19,11 @@ public class EmployeeSalaryCalculator
 class EmployeeObject
 {
 	private int basicPay;
-	private double HRA;
-	private double bonus;
+	private double hra;
+	private int bonus;
 
 	
-	EmployeeObject(int basicPay, double HRA, double bonus)
+	EmployeeObject(int basicPay, double hra, int bonus)
 	{
 		this.basicPay = basicPay;
 		this.HRA = HRA;
